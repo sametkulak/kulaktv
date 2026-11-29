@@ -3955,6 +3955,75 @@
         ],
         "removedChannels": []
       }
+    },
+    {
+      "updatedAt": "2026-11-29T09:00:52.086746+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 315,
+      "logosFilled": 16,
+      "health": {
+        "checked": 543,
+        "healthy": 351,
+        "failed": 192,
+        "ratio": 0.646
+      },
+      "providers": {
+        "OnurEröz Türkiye": 65,
+        "ByteFix Repairs": 83,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 72,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 89,
+        "programmeCount": 2795
+      },
+      "changes": {
+        "channelDelta": 40,
+        "addedCount": 42,
+        "removedCount": 2,
+        "addedChannels": [
+          "TV 42",
+          "CNN TURK",
+          "NR 1 TURK",
+          "KANAL B",
+          "MUGLA TÜRK TV",
+          "TARIM TV",
+          "TV 25",
+          "TV 48",
+          "TV A",
+          "VAN GOLU TV",
+          "VRT",
+          "VTV TÜRK",
+          "PAZARCIK TV",
+          "5 OCAK TV",
+          "ÖNDE TV",
+          "ANADOLUM TV",
+          "SiNEMA TV 2",
+          "SiNEMA Yerli",
+          "SiNEMA Yerli 2",
+          "SiNEMA Aile 2",
+          "SiNEMA Komedi",
+          "SiNEMA Komedi 2",
+          "SiNEMA Aksiyon 2",
+          "SiNEMA 1001",
+          "SiNEMA 1002",
+          "Moviesmart Türk HD",
+          "TH TURK HABER TV",
+          "SLOW KARADENIZ TV",
+          "TiViTURK",
+          "SEMERKAND TV WAY"
+        ],
+        "removedChannels": [
+          "TV8 5",
+          "TRT 2"
+        ]
+      }
     }
   ]
 }
