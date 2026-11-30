@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-11-29T09:00:52.086746+00:00",
-  "channelCount": 315,
+  "updatedAt": "2026-11-30T09:00:54.202837+00:00",
+  "channelCount": 276,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -36,8 +36,8 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 164,
-      "rawChannelCount": 164,
+      "channelCount": 167,
+      "rawChannelCount": 167,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -88,8 +88,8 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 163,
-      "rawChannelCount": 171,
+      "channelCount": 162,
+      "rawChannelCount": 170,
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
@@ -102,15 +102,10 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 543,
-    "healthyUrls": 351,
-    "failedUrls": 192,
+    "checkedUrls": 546,
+    "healthyUrls": 356,
+    "failedUrls": 190,
     "failures": [
-      {
-        "channel": "NOW TV",
-        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-        "detail": "('İki testte de başarısız • The read operation timed out',)"
-      },
       {
         "channel": "TV 8",
         "url": "https://x.canlitvapp.com/kanal8/index.m3u8",
@@ -255,27 +250,37 @@
         "channel": "TRT COCUK",
         "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+      },
+      {
+        "channel": "KANAL 33",
+        "url": "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 44,
-    "removedAfterTwoFailures": 68
+    "pendingRemoval": 4,
+    "removedAfterTwoFailures": 109
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-11-29T09:00:52.086746+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/28.json,https://www.turksatkablo.com.tr/userUpload/EPG/29.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 89,
-    "programmeCount": 2795
+    "updatedAt": "2026-11-30T09:00:54.202837+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/29.json,https://www.turksatkablo.com.tr/userUpload/EPG/30.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 79,
+    "programmeCount": 2451
   },
   "changes": {
-    "channelDelta": 40,
-    "addedCount": 42,
-    "removedCount": 2,
+    "channelDelta": -39,
+    "addedCount": 4,
+    "removedCount": 43,
     "addedChannels": [
-      "TV 42",
+      "TV 8.5",
+      "TRT 2",
+      "Kayi TV (1080p)",
+      "Moj TV (1080p)"
+    ],
+    "removedChannels": [
       "CNN TURK",
       "NR 1 TURK",
       "KANAL B",
@@ -304,11 +309,8 @@
       "TH TURK HABER TV",
       "SLOW KARADENIZ TV",
       "TiViTURK",
-      "SEMERKAND TV WAY"
-    ],
-    "removedChannels": [
-      "TV8 5",
-      "TRT 2"
+      "SEMERKAND TV WAY",
+      "KANAL ON 4 TV"
     ]
   },
   "message": "Multi-source playlist merged successfully."
