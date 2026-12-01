@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-11-30T09:00:54.202837+00:00",
-  "channelCount": 276,
+  "updatedAt": "2026-12-01T09:00:58.376466+00:00",
+  "channelCount": 275,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -88,8 +88,8 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 162,
-      "rawChannelCount": 170,
+      "channelCount": 165,
+      "rawChannelCount": 173,
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 546,
-    "healthyUrls": 356,
-    "failedUrls": 190,
+    "checkedUrls": 547,
+    "healthyUrls": 351,
+    "failedUrls": 196,
     "failures": [
       {
         "channel": "TV 8",
@@ -260,57 +260,28 @@
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
     "pendingRemoval": 4,
-    "removedAfterTwoFailures": 109
+    "removedAfterTwoFailures": 110
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-11-30T09:00:54.202837+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/29.json,https://www.turksatkablo.com.tr/userUpload/EPG/30.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 79,
-    "programmeCount": 2451
+    "updatedAt": "2026-12-01T09:00:58.376466+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/30.json,https://www.turksatkablo.com.tr/userUpload/EPG/1.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 80,
+    "programmeCount": 2462
   },
   "changes": {
-    "channelDelta": -39,
-    "addedCount": 4,
-    "removedCount": 43,
+    "channelDelta": -1,
+    "addedCount": 2,
+    "removedCount": 3,
     "addedChannels": [
-      "TV 8.5",
-      "TRT 2",
-      "Kayi TV (1080p)",
-      "Moj TV (1080p)"
+      "ATV Avrupa (576p)",
+      "Show Turk (1080p)"
     ],
     "removedChannels": [
-      "CNN TURK",
-      "NR 1 TURK",
-      "KANAL B",
-      "MUGLA TÜRK TV",
-      "TARIM TV",
-      "TV 25",
-      "TV 48",
-      "TV A",
-      "VAN GOLU TV",
-      "VRT",
-      "VTV TÜRK",
-      "PAZARCIK TV",
-      "5 OCAK TV",
-      "ÖNDE TV",
-      "ANADOLUM TV",
-      "SiNEMA TV 2",
-      "SiNEMA Yerli",
-      "SiNEMA Yerli 2",
-      "SiNEMA Aile 2",
-      "SiNEMA Komedi",
-      "SiNEMA Komedi 2",
-      "SiNEMA Aksiyon 2",
-      "SiNEMA 1001",
-      "SiNEMA 1002",
-      "Moviesmart Türk HD",
-      "TH TURK HABER TV",
-      "SLOW KARADENIZ TV",
-      "TiViTURK",
-      "SEMERKAND TV WAY",
-      "KANAL ON 4 TV"
+      "BIR TV",
+      "DERiN TV",
+      "Erzurum Web TV"
     ]
   },
   "message": "Multi-source playlist merged successfully."

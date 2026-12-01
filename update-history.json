@@ -4095,6 +4095,48 @@
           "KANAL ON 4 TV"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-01T09:00:58.376466+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 275,
+      "logosFilled": 16,
+      "health": {
+        "checked": 547,
+        "healthy": 351,
+        "failed": 196,
+        "ratio": 0.642
+      },
+      "providers": {
+        "OnurEröz Türkiye": 65,
+        "ByteFix Repairs": 83,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 72,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 80,
+        "programmeCount": 2462
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 2,
+        "removedCount": 3,
+        "addedChannels": [
+          "ATV Avrupa (576p)",
+          "Show Turk (1080p)"
+        ],
+        "removedChannels": [
+          "BIR TV",
+          "DERiN TV",
+          "Erzurum Web TV"
+        ]
+      }
     }
   ]
 }
