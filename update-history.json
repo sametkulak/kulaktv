@@ -4177,6 +4177,43 @@
           "Alanya Posta TV"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-03T09:00:53.693204+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 275,
+      "logosFilled": 16,
+      "health": {
+        "checked": 545,
+        "healthy": 339,
+        "failed": 206,
+        "ratio": 0.622
+      },
+      "providers": {
+        "OnurEröz Türkiye": 64,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 74,
+        "discevisita": 97,
+        "iptv-turk-tr": 71,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 78,
+        "programmeCount": 2450
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 0,
+        "removedCount": 1,
+        "addedChannels": [],
+        "removedChannels": [
+          "KANAL 3"
+        ]
+      }
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-02T09:00:54.305922+00:00",
-  "channelCount": 276,
+  "updatedAt": "2026-12-03T09:00:53.693204+00:00",
+  "channelCount": 275,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -15,7 +15,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 65,
+      "trustScore": 64,
       "trustLabel": "Orta",
       "automatic": false
     },
@@ -28,7 +28,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 82,
+      "trustScore": 81,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -41,7 +41,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 75,
+      "trustScore": 74,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -67,7 +67,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 72,
+      "trustScore": 71,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -80,7 +80,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 91,
+      "trustScore": 92,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -93,7 +93,7 @@
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
-      "trustScore": 79,
+      "trustScore": 78,
       "trustLabel": "Güvenilir",
       "automatic": false
     }
@@ -102,14 +102,19 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 546,
-    "healthyUrls": 355,
-    "failedUrls": 191,
+    "checkedUrls": 545,
+    "healthyUrls": 339,
+    "failedUrls": 206,
     "failures": [
+      {
+        "channel": "NOW TV",
+        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+        "detail": "('İki testte de başarısız • The read operation timed out',)"
+      },
       {
         "channel": "TV 8",
         "url": "https://x.canlitvapp.com/kanal8/index.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "TV 8",
@@ -187,6 +192,16 @@
         "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kanal7.blutv.com'. (_ssl.c:1081)>\",)"
       },
       {
+        "channel": "360",
+        "url": "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "360",
+        "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
         "channel": "TV100",
         "url": "https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
@@ -207,6 +222,11 @@
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
+        "channel": "24",
+        "url": "https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
         "channel": "A SPOR",
         "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aSPOR/aSPOR_1080p.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
@@ -214,7 +234,7 @@
       {
         "channel": "A SPOR",
         "url": "https://x.canlitvapp.com/aSPOR/index.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "A SPOR",
@@ -235,51 +255,28 @@
         "channel": "A SPOR",
         "url": "https://live.canlitvulusal.xyz/live/aspor/index.m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "TRT COCUK",
-        "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
-      },
-      {
-        "channel": "KANAL 3",
-        "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 1,
-    "removedAfterTwoFailures": 109
+    "pendingRemoval": 9,
+    "removedAfterTwoFailures": 110
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-02T09:00:54.305922+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/1.json,https://www.turksatkablo.com.tr/userUpload/EPG/2.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "updatedAt": "2026-12-03T09:00:53.693204+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/2.json,https://www.turksatkablo.com.tr/userUpload/EPG/3.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
     "matchedChannels": 78,
-    "programmeCount": 2480
+    "programmeCount": 2450
   },
   "changes": {
-    "channelDelta": 1,
-    "addedCount": 2,
+    "channelDelta": -1,
+    "addedCount": 0,
     "removedCount": 1,
-    "addedChannels": [
-      "beIN Sports 1 Turk (1080p)",
-      "TRT 3 (1080p)"
-    ],
+    "addedChannels": [],
     "removedChannels": [
-      "Alanya Posta TV"
+      "KANAL 3"
     ]
   },
   "message": "Multi-source playlist merged successfully."
