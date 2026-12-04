@@ -4214,6 +4214,49 @@
           "KANAL 3"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-04T09:00:53.613562+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 271,
+      "logosFilled": 16,
+      "health": {
+        "checked": 546,
+        "healthy": 340,
+        "failed": 206,
+        "ratio": 0.623
+      },
+      "providers": {
+        "OnurEröz Türkiye": 64,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 74,
+        "discevisita": 97,
+        "iptv-turk-tr": 70,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 82,
+        "programmeCount": 2640
+      },
+      "changes": {
+        "channelDelta": -4,
+        "addedCount": 1,
+        "removedCount": 5,
+        "addedChannels": [
+          "BIR TV"
+        ],
+        "removedChannels": [
+          "360 TV",
+          "24",
+          "SAGLIK CHANEL",
+          "ATV Avrupa (576p)",
+          "TV 24 (720p)"
+        ]
+      }
     }
   ]
 }
