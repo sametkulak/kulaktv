@@ -4257,6 +4257,50 @@
           "TV 24 (720p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-05T09:00:51.887544+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 272,
+      "logosFilled": 16,
+      "health": {
+        "checked": 550,
+        "healthy": 340,
+        "failed": 210,
+        "ratio": 0.618
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 74,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 84,
+        "programmeCount": 2534
+      },
+      "changes": {
+        "channelDelta": 1,
+        "addedCount": 4,
+        "removedCount": 3,
+        "addedChannels": [
+          "A Para (1080p)",
+          "SAGLIK CHANEL",
+          "Baby TV",
+          "Cay TV (1080i)"
+        ],
+        "removedChannels": [
+          "ARAS TV",
+          "KN Music TV (1080p)",
+          "CBS NEWS"
+        ]
+      }
     }
   ]
 }

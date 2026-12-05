@@ -1,8 +1,8 @@
 {
   "version": 1,
   "status": "updated",
-  "updatedAt": "2026-12-04T09:02:43.296327+00:00",
-  "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/4.json,https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-  "matchedChannels": 82,
-  "programmeCount": 2640
+  "updatedAt": "2026-12-05T09:02:30.041352+00:00",
+  "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://www.turksatkablo.com.tr/userUpload/EPG/6.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+  "matchedChannels": 84,
+  "programmeCount": 2534
 }

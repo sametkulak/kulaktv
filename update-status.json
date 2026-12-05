@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-04T09:00:53.613562+00:00",
-  "channelCount": 271,
+  "updatedAt": "2026-12-05T09:00:51.887544+00:00",
+  "channelCount": 272,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -15,7 +15,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 64,
+      "trustScore": 63,
       "trustLabel": "Orta",
       "automatic": false
     },
@@ -36,8 +36,8 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 167,
-      "rawChannelCount": 167,
+      "channelCount": 168,
+      "rawChannelCount": 168,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -54,7 +54,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 97,
+      "trustScore": 96,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -67,8 +67,8 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 70,
-      "trustLabel": "Güvenilir",
+      "trustScore": 69,
+      "trustLabel": "Orta",
       "automatic": false
     },
     {
@@ -80,7 +80,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 91,
+      "trustScore": 92,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -88,9 +88,9 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 164,
-      "rawChannelCount": 173,
-      "filteredOutCount": 9,
+      "channelCount": 166,
+      "rawChannelCount": 174,
+      "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
       "trustScore": 78,
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 546,
+    "checkedUrls": 550,
     "healthyUrls": 340,
-    "failedUrls": 206,
+    "failedUrls": 210,
     "failures": [
       {
         "channel": "TV 8",
@@ -259,30 +259,31 @@
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 5,
-    "removedAfterTwoFailures": 114
+    "pendingRemoval": 6,
+    "removedAfterTwoFailures": 115
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-04T09:00:53.613562+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/3.json,https://www.turksatkablo.com.tr/userUpload/EPG/4.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 82,
-    "programmeCount": 2640
+    "updatedAt": "2026-12-05T09:00:51.887544+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/4.json,https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 84,
+    "programmeCount": 2534
   },
   "changes": {
-    "channelDelta": -4,
-    "addedCount": 1,
-    "removedCount": 5,
+    "channelDelta": 1,
+    "addedCount": 4,
+    "removedCount": 3,
     "addedChannels": [
-      "BIR TV"
+      "A Para (1080p)",
+      "SAGLIK CHANEL",
+      "Baby TV",
+      "Cay TV (1080i)"
     ],
     "removedChannels": [
-      "360 TV",
-      "24",
-      "SAGLIK CHANEL",
-      "ATV Avrupa (576p)",
-      "TV 24 (720p)"
+      "ARAS TV",
+      "KN Music TV (1080p)",
+      "CBS NEWS"
     ]
   },
   "message": "Multi-source playlist merged successfully."
