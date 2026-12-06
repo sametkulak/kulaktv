@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-05T09:00:51.887544+00:00",
-  "channelCount": 272,
+  "updatedAt": "2026-12-06T09:00:51.847793+00:00",
+  "channelCount": 271,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 550,
-    "healthyUrls": 340,
-    "failedUrls": 210,
+    "checkedUrls": 548,
+    "healthyUrls": 342,
+    "failedUrls": 206,
     "failures": [
       {
         "channel": "TV 8",
@@ -125,16 +125,6 @@
         "channel": "TV 8",
         "url": "https://goldvod.org/tv/uyanik?id=8&extension=m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "TV 8",
-        "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788",
-        "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
-      },
-      {
-        "channel": "TV 8",
-        "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
-        "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
       },
       {
         "channel": "SHOW TV HD",
@@ -255,35 +245,43 @@
         "channel": "A SPOR",
         "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "A SPOR",
+        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "TRT COCUK",
+        "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 6,
+    "pendingRemoval": 4,
     "removedAfterTwoFailures": 115
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-05T09:00:51.887544+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/4.json,https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 84,
-    "programmeCount": 2534
+    "updatedAt": "2026-12-06T09:00:51.847793+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://www.turksatkablo.com.tr/userUpload/EPG/6.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 82,
+    "programmeCount": 2431
   },
   "changes": {
-    "channelDelta": 1,
-    "addedCount": 4,
+    "channelDelta": -1,
+    "addedCount": 2,
     "removedCount": 3,
     "addedChannels": [
-      "A Para (1080p)",
-      "SAGLIK CHANEL",
-      "Baby TV",
-      "Cay TV (1080i)"
+      "Number 1 Turk",
+      "TV 8 INT"
     ],
     "removedChannels": [
-      "ARAS TV",
-      "KN Music TV (1080p)",
-      "CBS NEWS"
+      "TRT 2",
+      "NR1",
+      "Cay TV (1080i)"
     ]
   },
   "message": "Multi-source playlist merged successfully."

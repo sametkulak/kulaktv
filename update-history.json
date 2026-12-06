@@ -4301,6 +4301,48 @@
           "CBS NEWS"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-06T09:00:51.847793+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 271,
+      "logosFilled": 16,
+      "health": {
+        "checked": 548,
+        "healthy": 342,
+        "failed": 206,
+        "ratio": 0.624
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 74,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 78
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 82,
+        "programmeCount": 2431
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 2,
+        "removedCount": 3,
+        "addedChannels": [
+          "Number 1 Turk",
+          "TV 8 INT"
+        ],
+        "removedChannels": [
+          "TRT 2",
+          "NR1",
+          "Cay TV (1080i)"
+        ]
+      }
     }
   ]
 }
