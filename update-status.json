@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-06T09:00:51.847793+00:00",
-  "channelCount": 271,
+  "updatedAt": "2026-12-07T09:00:54.562533+00:00",
+  "channelCount": 276,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -36,8 +36,8 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 168,
-      "rawChannelCount": 168,
+      "channelCount": 170,
+      "rawChannelCount": 170,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 548,
-    "healthyUrls": 342,
-    "failedUrls": 206,
+    "checkedUrls": 553,
+    "healthyUrls": 344,
+    "failedUrls": 209,
     "failures": [
       {
         "channel": "TV 8",
@@ -125,6 +125,16 @@
         "channel": "TV 8",
         "url": "https://goldvod.org/tv/uyanik?id=8&extension=m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
+      },
+      {
+        "channel": "TV 8",
+        "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788",
+        "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
+      },
+      {
+        "channel": "TV 8",
+        "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
+        "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
       },
       {
         "channel": "SHOW TV HD",
@@ -245,43 +255,35 @@
         "channel": "A SPOR",
         "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "TRT COCUK",
-        "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 4,
-    "removedAfterTwoFailures": 115
+    "pendingRemoval": 5,
+    "removedAfterTwoFailures": 113
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-06T09:00:51.847793+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/5.json,https://www.turksatkablo.com.tr/userUpload/EPG/6.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "updatedAt": "2026-12-07T09:00:54.562533+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/6.json,https://www.turksatkablo.com.tr/userUpload/EPG/7.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
     "matchedChannels": 82,
-    "programmeCount": 2431
+    "programmeCount": 2481
   },
   "changes": {
-    "channelDelta": -1,
-    "addedCount": 2,
-    "removedCount": 3,
+    "channelDelta": 5,
+    "addedCount": 6,
+    "removedCount": 1,
     "addedChannels": [
-      "Number 1 Turk",
-      "TV 8 INT"
+      "Tivibu Spor (1080p)",
+      "NR1",
+      "ARAS TV",
+      "A News (1080p)",
+      "ATV Avrupa (576p)",
+      "DMAX (Turkiye) (1080p)"
     ],
     "removedChannels": [
-      "TRT 2",
-      "NR1",
-      "Cay TV (1080i)"
+      "Baby TV"
     ]
   },
   "message": "Multi-source playlist merged successfully."
