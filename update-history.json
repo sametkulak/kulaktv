@@ -4387,6 +4387,50 @@
           "Baby TV"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-08T09:01:04.912054+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 275,
+      "logosFilled": 8,
+      "health": {
+        "checked": 552,
+        "healthy": 350,
+        "failed": 202,
+        "ratio": 0.634
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 83,
+        "programmeCount": 2680
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 3,
+        "removedCount": 4,
+        "addedChannels": [
+          "TRT 2",
+          "DHA Canli",
+          "Agro TV (Turkiye) (1080p)"
+        ],
+        "removedChannels": [
+          "KTV KONYA",
+          "beIN Sports 1 Turk (1080p)",
+          "TRT 3 (1080p)",
+          "TV 8 INT"
+        ]
+      }
     }
   ]
 }

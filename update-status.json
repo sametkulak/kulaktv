@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-07T09:00:54.562533+00:00",
-  "channelCount": 276,
+  "updatedAt": "2026-12-08T09:01:04.912054+00:00",
+  "channelCount": 275,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -36,12 +36,12 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 170,
-      "rawChannelCount": 170,
+      "channelCount": 171,
+      "rawChannelCount": 171,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 74,
+      "trustScore": 75,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -88,23 +88,23 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 166,
-      "rawChannelCount": 174,
+      "channelCount": 167,
+      "rawChannelCount": 175,
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
-      "trustScore": 78,
+      "trustScore": 79,
       "trustLabel": "Güvenilir",
       "automatic": false
     }
   ],
-  "logosFilled": 16,
+  "logosFilled": 8,
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 553,
-    "healthyUrls": 344,
-    "failedUrls": 209,
+    "checkedUrls": 552,
+    "healthyUrls": 350,
+    "failedUrls": 202,
     "failures": [
       {
         "channel": "TV 8",
@@ -144,7 +144,7 @@
       {
         "channel": "SHOW TV HD",
         "url": "https://tv.cdn-vizi.workers.dev/?ID=3",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
+        "detail": "('İki testte de başarısız • <urlopen error [Errno -5] No address associated with hostname>',)"
       },
       {
         "channel": "STAR TV",
@@ -159,7 +159,7 @@
       {
         "channel": "STAR TV",
         "url": "https://tv.cdn-vizi.workers.dev/?ID=5",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
+        "detail": "('İki testte de başarısız • <urlopen error [Errno -5] No address associated with hostname>',)"
       },
       {
         "channel": "STAR TV",
@@ -259,31 +259,31 @@
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 5,
-    "removedAfterTwoFailures": 113
+    "pendingRemoval": 2,
+    "removedAfterTwoFailures": 115
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-07T09:00:54.562533+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/6.json,https://www.turksatkablo.com.tr/userUpload/EPG/7.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 82,
-    "programmeCount": 2481
+    "updatedAt": "2026-12-08T09:01:04.912054+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/7.json,https://www.turksatkablo.com.tr/userUpload/EPG/8.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 83,
+    "programmeCount": 2680
   },
   "changes": {
-    "channelDelta": 5,
-    "addedCount": 6,
-    "removedCount": 1,
+    "channelDelta": -1,
+    "addedCount": 3,
+    "removedCount": 4,
     "addedChannels": [
-      "Tivibu Spor (1080p)",
-      "NR1",
-      "ARAS TV",
-      "A News (1080p)",
-      "ATV Avrupa (576p)",
-      "DMAX (Turkiye) (1080p)"
+      "TRT 2",
+      "DHA Canli",
+      "Agro TV (Turkiye) (1080p)"
     ],
     "removedChannels": [
-      "Baby TV"
+      "KTV KONYA",
+      "beIN Sports 1 Turk (1080p)",
+      "TRT 3 (1080p)",
+      "TV 8 INT"
     ]
   },
   "message": "Multi-source playlist merged successfully."
