@@ -4431,6 +4431,48 @@
           "TV 8 INT"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-09T09:00:55.716157+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 278,
+      "logosFilled": 16,
+      "health": {
+        "checked": 551,
+        "healthy": 348,
+        "failed": 203,
+        "ratio": 0.632
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 83,
+        "programmeCount": 2610
+      },
+      "changes": {
+        "channelDelta": 3,
+        "addedCount": 4,
+        "removedCount": 1,
+        "addedChannels": [
+          "KTV KONYA",
+          "beIN Sports 1 Turk (1080p)",
+          "TRT 3 (1080p)",
+          "NTV Series (576p)"
+        ],
+        "removedChannels": [
+          "BIR TV"
+        ]
+      }
     }
   ]
 }
