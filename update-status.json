@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-09T09:00:55.716157+00:00",
-  "channelCount": 278,
+  "updatedAt": "2026-12-10T09:00:54.542854+00:00",
+  "channelCount": 277,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -36,8 +36,8 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 171,
-      "rawChannelCount": 171,
+      "channelCount": 172,
+      "rawChannelCount": 172,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -80,7 +80,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 92,
+      "trustScore": 91,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -88,8 +88,8 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 170,
-      "rawChannelCount": 178,
+      "channelCount": 169,
+      "rawChannelCount": 177,
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 551,
-    "healthyUrls": 348,
-    "failedUrls": 203,
+    "checkedUrls": 553,
+    "healthyUrls": 345,
+    "failedUrls": 208,
     "failures": [
       {
         "channel": "TV 8",
@@ -259,29 +259,27 @@
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 4,
-    "removedAfterTwoFailures": 113
+    "pendingRemoval": 5,
+    "removedAfterTwoFailures": 115
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-09T09:00:55.716157+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/8.json,https://www.turksatkablo.com.tr/userUpload/EPG/9.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "updatedAt": "2026-12-10T09:00:54.542854+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/9.json,https://www.turksatkablo.com.tr/userUpload/EPG/10.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
     "matchedChannels": 83,
-    "programmeCount": 2610
+    "programmeCount": 2663
   },
   "changes": {
-    "channelDelta": 3,
-    "addedCount": 4,
-    "removedCount": 1,
+    "channelDelta": -1,
+    "addedCount": 1,
+    "removedCount": 2,
     "addedChannels": [
-      "KTV KONYA",
-      "beIN Sports 1 Turk (1080p)",
-      "TRT 3 (1080p)",
-      "NTV Series (576p)"
+      "Trabzon Buyuksehir Belediyesi TV"
     ],
     "removedChannels": [
-      "BIR TV"
+      "DHA Canli",
+      "ATV Avrupa (576p)"
     ]
   },
   "message": "Multi-source playlist merged successfully."

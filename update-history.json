@@ -4473,6 +4473,46 @@
           "BIR TV"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-10T09:00:54.542854+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 277,
+      "logosFilled": 16,
+      "health": {
+        "checked": 553,
+        "healthy": 345,
+        "failed": 208,
+        "ratio": 0.624
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 83,
+        "programmeCount": 2663
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 1,
+        "removedCount": 2,
+        "addedChannels": [
+          "Trabzon Buyuksehir Belediyesi TV"
+        ],
+        "removedChannels": [
+          "DHA Canli",
+          "ATV Avrupa (576p)"
+        ]
+      }
     }
   ]
 }
