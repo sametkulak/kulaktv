@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-10T09:00:54.542854+00:00",
-  "channelCount": 277,
+  "updatedAt": "2026-12-11T09:00:55.738108+00:00",
+  "channelCount": 274,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -80,7 +80,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 91,
+      "trustScore": 92,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 553,
+    "checkedUrls": 551,
     "healthyUrls": 345,
-    "failedUrls": 208,
+    "failedUrls": 206,
     "failures": [
       {
         "channel": "TV 8",
@@ -207,11 +207,6 @@
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
       },
       {
-        "channel": "BEYAZ TV",
-        "url": "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
-        "detail": "('İki testte de başarısız • [Errno 104] Connection reset by peer',)"
-      },
-      {
         "channel": "HABERTURK",
         "url": "https://trn03.tulix.tv/gt-haberturk/index.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
@@ -255,31 +250,35 @@
         "channel": "A SPOR",
         "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "A SPOR",
+        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 5,
-    "removedAfterTwoFailures": 115
+    "pendingRemoval": 2,
+    "removedAfterTwoFailures": 118
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-10T09:00:54.542854+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/9.json,https://www.turksatkablo.com.tr/userUpload/EPG/10.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 83,
-    "programmeCount": 2663
+    "updatedAt": "2026-12-11T09:00:55.738108+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/10.json,https://www.turksatkablo.com.tr/userUpload/EPG/11.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 84,
+    "programmeCount": 2626
   },
   "changes": {
-    "channelDelta": -1,
-    "addedCount": 1,
-    "removedCount": 2,
-    "addedChannels": [
-      "Trabzon Buyuksehir Belediyesi TV"
-    ],
+    "channelDelta": -3,
+    "addedCount": 0,
+    "removedCount": 3,
+    "addedChannels": [],
     "removedChannels": [
-      "DHA Canli",
-      "ATV Avrupa (576p)"
+      "Number 1 Turk",
+      "beIN Sports 1 Turk (1080p)",
+      "TRT 3 (1080p)"
     ]
   },
   "message": "Multi-source playlist merged successfully."

@@ -4513,6 +4513,45 @@
           "ATV Avrupa (576p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-11T09:00:55.738108+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 274,
+      "logosFilled": 16,
+      "health": {
+        "checked": 551,
+        "healthy": 345,
+        "failed": 206,
+        "ratio": 0.626
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 84,
+        "programmeCount": 2626
+      },
+      "changes": {
+        "channelDelta": -3,
+        "addedCount": 0,
+        "removedCount": 3,
+        "addedChannels": [],
+        "removedChannels": [
+          "Number 1 Turk",
+          "beIN Sports 1 Turk (1080p)",
+          "TRT 3 (1080p)"
+        ]
+      }
     }
   ]
 }
