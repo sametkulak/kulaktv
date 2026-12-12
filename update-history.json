@@ -4552,6 +4552,41 @@
           "TRT 3 (1080p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-12T09:00:49.674133+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 274,
+      "logosFilled": 16,
+      "health": {
+        "checked": 551,
+        "healthy": 347,
+        "failed": 204,
+        "ratio": 0.63
+      },
+      "providers": {
+        "OnurEröz Türkiye": 63,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 77,
+        "programmeCount": 2410
+      },
+      "changes": {
+        "channelDelta": 0,
+        "addedCount": 0,
+        "removedCount": 0,
+        "addedChannels": [],
+        "removedChannels": []
+      }
     }
   ]
 }
