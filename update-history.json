@@ -4587,6 +4587,50 @@
         "addedChannels": [],
         "removedChannels": []
       }
+    },
+    {
+      "updatedAt": "2026-12-13T09:00:56.538670+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 282,
+      "logosFilled": 8,
+      "health": {
+        "checked": 559,
+        "healthy": 347,
+        "failed": 212,
+        "ratio": 0.621
+      },
+      "providers": {
+        "OnurEröz Türkiye": 62,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 87,
+        "programmeCount": 2718
+      },
+      "changes": {
+        "channelDelta": 8,
+        "addedCount": 8,
+        "removedCount": 0,
+        "addedChannels": [
+          "BIR TV",
+          "DHA Canli",
+          "On4 TV",
+          "Number 1 Turk",
+          "Baby TV",
+          "EuroStar (1080p)",
+          "OBB TV (480p)",
+          "Saban TV (720p)"
+        ],
+        "removedChannels": []
+      }
     }
   ]
 }
