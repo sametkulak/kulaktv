@@ -4631,6 +4631,43 @@
         ],
         "removedChannels": []
       }
+    },
+    {
+      "updatedAt": "2026-12-14T09:00:51.071606+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 281,
+      "logosFilled": 16,
+      "health": {
+        "checked": 559,
+        "healthy": 356,
+        "failed": 203,
+        "ratio": 0.637
+      },
+      "providers": {
+        "OnurEröz Türkiye": 62,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 87,
+        "programmeCount": 2745
+      },
+      "changes": {
+        "channelDelta": -1,
+        "addedCount": 0,
+        "removedCount": 1,
+        "addedChannels": [],
+        "removedChannels": [
+          "Saban TV (720p)"
+        ]
+      }
     }
   ]
 }
