@@ -4668,6 +4668,45 @@
           "Saban TV (720p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-15T09:00:55.422867+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 281,
+      "logosFilled": 16,
+      "health": {
+        "checked": 557,
+        "healthy": 354,
+        "failed": 203,
+        "ratio": 0.636
+      },
+      "providers": {
+        "OnurEröz Türkiye": 62,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 48,
+        "programmeCount": 1344
+      },
+      "changes": {
+        "channelDelta": 0,
+        "addedCount": 1,
+        "removedCount": 1,
+        "addedChannels": [
+          "TRT 3 (1080p)"
+        ],
+        "removedChannels": [
+          "DHA Canli"
+        ]
+      }
     }
   ]
 }
