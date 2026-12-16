@@ -4707,6 +4707,45 @@
           "DHA Canli"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-16T09:01:01.655689+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 281,
+      "logosFilled": 8,
+      "health": {
+        "checked": 556,
+        "healthy": 353,
+        "failed": 203,
+        "ratio": 0.635
+      },
+      "providers": {
+        "OnurEröz Türkiye": 62,
+        "ByteFix Repairs": 81,
+        "iptv-org Türkiye": 75,
+        "discevisita": 97,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 92,
+        "dearbulut Türkiye": 80
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 85,
+        "programmeCount": 2642
+      },
+      "changes": {
+        "channelDelta": 0,
+        "addedCount": 1,
+        "removedCount": 1,
+        "addedChannels": [
+          "DHA Canli"
+        ],
+        "removedChannels": [
+          "TRT 2"
+        ]
+      }
     }
   ]
 }
