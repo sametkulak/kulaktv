@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-16T09:01:01.655689+00:00",
-  "channelCount": 281,
+  "updatedAt": "2026-12-17T09:00:51.265144+00:00",
+  "channelCount": 292,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -15,7 +15,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 62,
+      "trustScore": 61,
       "trustLabel": "Orta",
       "automatic": false
     },
@@ -28,7 +28,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 81,
+      "trustScore": 80,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -36,12 +36,12 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 174,
-      "rawChannelCount": 174,
+      "channelCount": 158,
+      "rawChannelCount": 158,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 75,
+      "trustScore": 78,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -54,7 +54,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 97,
+      "trustScore": 95,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -80,7 +80,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 92,
+      "trustScore": 90,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -88,28 +88,38 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 173,
-      "rawChannelCount": 181,
+      "channelCount": 174,
+      "rawChannelCount": 182,
       "filteredOutCount": 8,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
-      "trustScore": 80,
+      "trustScore": 79,
       "trustLabel": "Güvenilir",
       "automatic": false
     }
   ],
-  "logosFilled": 8,
+  "logosFilled": 16,
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 556,
-    "healthyUrls": 353,
-    "failedUrls": 203,
+    "checkedUrls": 563,
+    "healthyUrls": 338,
+    "failedUrls": 225,
     "failures": [
       {
         "channel": "NOW TV",
+        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
+      },
+      {
+        "channel": "NOW TV",
         "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
-        "detail": "('İki testte de başarısız • The read operation timed out',)"
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
+      },
+      {
+        "channel": "TV 8",
+        "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8_1080p.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "TV 8",
@@ -143,13 +153,28 @@
       },
       {
         "channel": "SHOW TV HD",
+        "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
+      },
+      {
+        "channel": "SHOW TV HD",
         "url": "https://goldvod.org/live/hpgdiscoo/123456/521.m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
       },
       {
         "channel": "SHOW TV HD",
         "url": "https://tv.cdn-vizi.workers.dev/?ID=3",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -5] No address associated with hostname>',)"
+        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
+      },
+      {
+        "channel": "SHOW TV HD",
+        "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
+      },
+      {
+        "channel": "KANAL D",
+        "url": "https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/kanald/kanald_1080p.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "STAR TV",
@@ -159,12 +184,12 @@
       {
         "channel": "STAR TV",
         "url": "https://emmazbvkkf.turknet.ercdn.net/cnifuowzza/startv/startv_720p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "STAR TV",
         "url": "https://tv.cdn-vizi.workers.dev/?ID=5",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -5] No address associated with hostname>',)"
+        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
       },
       {
         "channel": "STAR TV",
@@ -187,14 +212,14 @@
         "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kanal7dvr.blutv.com'. (_ssl.c:1081)>\",)"
       },
       {
-        "channel": "KANAL 7",
-        "url": "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8",
-        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kanal7.blutv.com'. (_ssl.c:1081)>\",)"
-      },
-      {
         "channel": "360",
         "url": "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "TEVE2",
+        "url": "https://ackaxsqacw.turknet.ercdn.net/ozfkfbbjba/teve2/teve2_1080p.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "TV100",
@@ -205,6 +230,11 @@
         "channel": "TV100",
         "url": "https://tv100.daioncdn.net/tv100/tv100_1080p.m3u8?app=web",
         "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
+      },
+      {
+        "channel": "HABERTURK",
+        "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8",
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "HABERTURK",
@@ -219,67 +249,45 @@
       {
         "channel": "A SPOR",
         "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aSPOR/aSPOR_1080p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
       },
       {
         "channel": "A SPOR",
         "url": "https://x.canlitvapp.com/aSPOR/index.m3u8",
         "detail": "('İki testte de başarısız • <urlopen error [Errno 111] Connection refused>',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aSPOR/aSPOR_1080p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://217.30.11.74/e/158.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aSPOR/aSPOR.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://live.canlitvulusal.xyz/live/aspor/index.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 1,
-    "removedAfterTwoFailures": 113
+    "pendingRemoval": 18,
+    "removedAfterTwoFailures": 100
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-16T09:01:01.655689+00:00",
-    "sourceUrl": "https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "updatedAt": "2026-12-17T09:00:51.265144+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/16.json,https://www.turksatkablo.com.tr/userUpload/EPG/17.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
     "matchedChannels": 85,
-    "programmeCount": 2642
+    "programmeCount": 2621
   },
   "changes": {
-    "channelDelta": 0,
-    "addedCount": 1,
-    "removedCount": 1,
+    "channelDelta": 11,
+    "addedCount": 11,
+    "removedCount": 0,
     "addedChannels": [
-      "DHA Canli"
+      "TV 52",
+      "CAY TV",
+      "ETV MANiSA",
+      "GUNEYDOGU TV",
+      "iCEL TV",
+      "KANAL 32",
+      "Line TV",
+      "MTurk TV",
+      "TV 1",
+      "Altas TV",
+      "TurkHaber TV (1080p)"
     ],
-    "removedChannels": [
-      "TRT 2"
-    ]
+    "removedChannels": []
   },
   "message": "Multi-source playlist merged successfully."
 }

@@ -4746,6 +4746,53 @@
           "TRT 2"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-17T09:00:51.265144+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 292,
+      "logosFilled": 16,
+      "health": {
+        "checked": 563,
+        "healthy": 338,
+        "failed": 225,
+        "ratio": 0.6
+      },
+      "providers": {
+        "OnurEröz Türkiye": 61,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 78,
+        "discevisita": 95,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 90,
+        "dearbulut Türkiye": 79
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 85,
+        "programmeCount": 2621
+      },
+      "changes": {
+        "channelDelta": 11,
+        "addedCount": 11,
+        "removedCount": 0,
+        "addedChannels": [
+          "TV 52",
+          "CAY TV",
+          "ETV MANiSA",
+          "GUNEYDOGU TV",
+          "iCEL TV",
+          "KANAL 32",
+          "Line TV",
+          "MTurk TV",
+          "TV 1",
+          "Altas TV",
+          "TurkHaber TV (1080p)"
+        ],
+        "removedChannels": []
+      }
     }
   ]
 }
