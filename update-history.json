@@ -4793,6 +4793,47 @@
         ],
         "removedChannels": []
       }
+    },
+    {
+      "updatedAt": "2026-12-18T09:00:53.779057+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 287,
+      "logosFilled": 17,
+      "health": {
+        "checked": 555,
+        "healthy": 360,
+        "failed": 195,
+        "ratio": 0.649
+      },
+      "providers": {
+        "OnurEröz Türkiye": 61,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 82,
+        "discevisita": 96,
+        "iptv-turk-tr": 69,
+        "qazim/IPTV": 90,
+        "dearbulut Türkiye": 83
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 88,
+        "programmeCount": 2786
+      },
+      "changes": {
+        "channelDelta": -5,
+        "addedCount": 0,
+        "removedCount": 5,
+        "addedChannels": [],
+        "removedChannels": [
+          "TRT COCUK DIYANET",
+          "REHBER TV",
+          "DHA Canli",
+          "Number 1 Turk",
+          "TRT 3"
+        ]
+      }
     }
   ]
 }
