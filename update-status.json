@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-18T09:00:53.779057+00:00",
-  "channelCount": 287,
+  "updatedAt": "2026-12-19T09:00:51.130735+00:00",
+  "channelCount": 291,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -41,7 +41,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 82,
+      "trustScore": 84,
       "trustLabel": "Güvenilir",
       "automatic": false
     },
@@ -49,8 +49,8 @@
       "name": "discevisita",
       "url": "https://raw.githubusercontent.com/discevisita/iptv/main/tr.m3u",
       "resolvedUrl": "https://raw.githubusercontent.com/discevisita/iptv/main/tr.m3u",
-      "channelCount": 74,
-      "rawChannelCount": 74,
+      "channelCount": 76,
+      "rawChannelCount": 76,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -67,7 +67,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 69,
+      "trustScore": 68,
       "trustLabel": "Orta",
       "automatic": false
     },
@@ -88,13 +88,13 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 159,
-      "rawChannelCount": 165,
+      "channelCount": 158,
+      "rawChannelCount": 164,
       "filteredOutCount": 6,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
-      "trustScore": 83,
-      "trustLabel": "Güvenilir",
+      "trustScore": 85,
+      "trustLabel": "Çok güvenilir",
       "automatic": false
     }
   ],
@@ -102,9 +102,9 @@
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 555,
-    "healthyUrls": 360,
-    "failedUrls": 195,
+    "checkedUrls": 556,
+    "healthyUrls": 357,
+    "failedUrls": 199,
     "failures": [
       {
         "channel": "TV 8",
@@ -247,41 +247,40 @@
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TRT COCUK DIYANET",
-        "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8",
+        "channel": "TRT AVAZ",
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
         "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TRT COCUK",
-        "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+        "channel": "TRT AVAZ",
+        "url": "https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8",
+        "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 3,
-    "removedAfterTwoFailures": 101
+    "pendingRemoval": 4,
+    "removedAfterTwoFailures": 99
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-18T09:00:53.779057+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/17.json,https://www.turksatkablo.com.tr/userUpload/EPG/18.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 88,
-    "programmeCount": 2786
+    "updatedAt": "2026-12-19T09:00:51.130735+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/18.json,https://www.turksatkablo.com.tr/userUpload/EPG/19.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 86,
+    "programmeCount": 2717
   },
   "changes": {
-    "channelDelta": -5,
-    "addedCount": 0,
-    "removedCount": 5,
-    "addedChannels": [],
-    "removedChannels": [
+    "channelDelta": 4,
+    "addedCount": 4,
+    "removedCount": 0,
+    "addedChannels": [
       "TRT COCUK DIYANET",
       "REHBER TV",
-      "DHA Canli",
-      "Number 1 Turk",
-      "TRT 3"
-    ]
+      "PRESS TV",
+      "CHANNEL NEWS ASIA"
+    ],
+    "removedChannels": []
   },
   "message": "Multi-source playlist merged successfully."
 }
