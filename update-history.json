@@ -4913,6 +4913,52 @@
           "ARAS TV"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-21T09:00:53.522288+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 286,
+      "logosFilled": 17,
+      "health": {
+        "checked": 554,
+        "healthy": 353,
+        "failed": 201,
+        "ratio": 0.637
+      },
+      "providers": {
+        "OnurEröz Türkiye": 61,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 87,
+        "discevisita": 96,
+        "iptv-turk-tr": 68,
+        "qazim/IPTV": 91,
+        "dearbulut Türkiye": 88
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 87,
+        "programmeCount": 2731
+      },
+      "changes": {
+        "channelDelta": -5,
+        "addedCount": 2,
+        "removedCount": 7,
+        "addedChannels": [
+          "TRT 2",
+          "ARAS TV"
+        ],
+        "removedChannels": [
+          "TRT COCUK DIYANET",
+          "KANAL 34",
+          "SAGLIK CHANEL",
+          "HÜR TV",
+          "BRÜKSEL TÜRK",
+          "TRT DİYANET ÇOCUK",
+          "KANAL 19"
+        ]
+      }
     }
   ]
 }
