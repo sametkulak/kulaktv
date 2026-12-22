@@ -4959,6 +4959,46 @@
           "KANAL 19"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-22T09:00:55.689150+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 287,
+      "logosFilled": 17,
+      "health": {
+        "checked": 552,
+        "healthy": 351,
+        "failed": 201,
+        "ratio": 0.636
+      },
+      "providers": {
+        "OnurEröz Türkiye": 61,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 88,
+        "discevisita": 96,
+        "iptv-turk-tr": 68,
+        "qazim/IPTV": 89,
+        "dearbulut Türkiye": 89
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 88,
+        "programmeCount": 2759
+      },
+      "changes": {
+        "channelDelta": 1,
+        "addedCount": 2,
+        "removedCount": 1,
+        "addedChannels": [
+          "TRT COCUK DIYANET",
+          "TRT DİYANET ÇOCUK"
+        ],
+        "removedChannels": [
+          "Number 1 Turk"
+        ]
+      }
     }
   ]
 }
