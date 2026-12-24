@@ -1358,14 +1358,12 @@ async function loadM3UText(text,sourceName,autoPlayFirst=false){
   setStatus('Hazır');
 
   if(autoPlayFirst && state.channels.length){
-    // İlk açılışta TRT 1 başlar. Liste yenileniyorsa mümkünse daha önce
-    // izlenen kanal korunur. Liste sırası değişse bile seçim isim üzerinden yapılır.
+    // İlk açılışta kanal listesinin ilk sırasındaki kanal başlar.
+    // Liste yenileniyorsa mümkünse daha önce izlenen kanal korunur.
     const previousChannel = previousName
       ? state.channels.find(channel => normalizeChannelName(channel.name) === normalizeChannelName(previousName))
       : null;
-    const startupChannel = previousChannel || state.channels.find(channel => normalizeChannelName(channel.name) === 'trt1')
-      || state.channels.find(channel => normalizeChannelName(channel.name).includes('trt1'));
-    playChannel(startupChannel || state.channels[0]);
+    playChannel(previousChannel || state.channels[0]);
   }
 }
 async function loadUrl(url,sourceLabel=url){const u=url.trim();if(!/^https?:\/\//i.test(u))throw new Error('Geçerli bir http/https M3U URL gir.');setStatus('Liste indiriliyor…');const res=await fetch(u,{cache:'no-store'});if(!res.ok)throw new Error(`Liste HTTP ${res.status} ile döndü.`);await loadM3UText(await res.text(),sourceLabel);}
