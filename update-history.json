@@ -5040,6 +5040,49 @@
           "BRT 1"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-24T09:00:55.168406+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 278,
+      "logosFilled": 17,
+      "health": {
+        "checked": 553,
+        "healthy": 341,
+        "failed": 212,
+        "ratio": 0.617
+      },
+      "providers": {
+        "OnurEröz Türkiye": 60,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 88,
+        "discevisita": 95,
+        "iptv-turk-tr": 68,
+        "qazim/IPTV": 87,
+        "dearbulut Türkiye": 89
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 84,
+        "programmeCount": 2537
+      },
+      "changes": {
+        "channelDelta": -7,
+        "addedCount": 0,
+        "removedCount": 7,
+        "addedChannels": [],
+        "removedChannels": [
+          "TRT 2",
+          "TRT COCUK DIYANET",
+          "BIR TV",
+          "TRT DİYANET ÇOCUK",
+          "ETV MANiSA",
+          "Semarkand TV",
+          "Semerkand TV (1080p)"
+        ]
+      }
     }
   ]
 }

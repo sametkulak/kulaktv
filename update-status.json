@@ -1,7 +1,7 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-23T09:00:56.741610+00:00",
-  "channelCount": 285,
+  "updatedAt": "2026-12-24T09:00:55.168406+00:00",
+  "channelCount": 278,
   "sourceCount": 7,
   "changed": true,
   "configuredSourceCount": 7,
@@ -88,8 +88,8 @@
       "name": "dearbulut Türkiye",
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
-      "channelCount": 156,
-      "rawChannelCount": 162,
+      "channelCount": 157,
+      "rawChannelCount": 163,
       "filteredOutCount": 6,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
@@ -103,14 +103,9 @@
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
     "checkedUrls": 553,
-    "healthyUrls": 338,
-    "failedUrls": 215,
+    "healthyUrls": 341,
+    "failedUrls": 212,
     "failures": [
-      {
-        "channel": "NOW TV",
-        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
-        "detail": "('İki testte de başarısız • The read operation timed out',)"
-      },
       {
         "channel": "TV 8",
         "url": "https://x.canlitvapp.com/kanal8/index.m3u8",
@@ -255,32 +250,39 @@
         "channel": "TRT COCUK DIYANET",
         "url": "https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8",
         "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "TRT COCUK",
+        "url": "https://trn03.tulix.tv/gt-trtcocuk/index.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 13,
-    "removedAfterTwoFailures": 104
+    "pendingRemoval": 3,
+    "removedAfterTwoFailures": 111
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-23T09:00:56.741610+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/22.json,https://www.turksatkablo.com.tr/userUpload/EPG/23.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 89,
-    "programmeCount": 2718
+    "updatedAt": "2026-12-24T09:00:55.168406+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/23.json,https://www.turksatkablo.com.tr/userUpload/EPG/24.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 84,
+    "programmeCount": 2537
   },
   "changes": {
-    "channelDelta": -2,
-    "addedCount": 1,
-    "removedCount": 3,
-    "addedChannels": [
-      "Number 1 Turk"
-    ],
+    "channelDelta": -7,
+    "addedCount": 0,
+    "removedCount": 7,
+    "addedChannels": [],
     "removedChannels": [
-      "REHBER TV",
-      "Baby TV",
-      "BRT 1"
+      "TRT 2",
+      "TRT COCUK DIYANET",
+      "BIR TV",
+      "TRT DİYANET ÇOCUK",
+      "ETV MANiSA",
+      "Semarkand TV",
+      "Semerkand TV (1080p)"
     ]
   },
   "message": "Multi-source playlist merged successfully."
