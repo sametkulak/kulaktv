@@ -1,11 +1,11 @@
-const CACHE_NAME = 'kulaktv-shell-v27';
+const CACHE_NAME = 'kulaktv-shell-v28';
 
 const APP_SHELL = [
   './',
   './index.html',
   './style.css?v=20261103-07',
   './auth.js?v=20261117-02',
-  './app.js?v=20261117-01',
+  './app.js?v=20261225-01',
   './telemetry-config.js?v=20261012-1',
   './logo.png?v=20261009-1-1',
   './favicon.svg',
