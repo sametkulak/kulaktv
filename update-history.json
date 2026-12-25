@@ -5083,6 +5083,47 @@
           "Semerkand TV (1080p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-25T09:00:56.043379+00:00",
+      "status": "updated",
+      "sourceCount": 7,
+      "configuredSourceCount": 7,
+      "channelCount": 280,
+      "logosFilled": 17,
+      "health": {
+        "checked": 553,
+        "healthy": 343,
+        "failed": 210,
+        "ratio": 0.62
+      },
+      "providers": {
+        "OnurEröz Türkiye": 60,
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 87,
+        "discevisita": 95,
+        "iptv-turk-tr": 68,
+        "qazim/IPTV": 88,
+        "dearbulut Türkiye": 89
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 83,
+        "programmeCount": 2601
+      },
+      "changes": {
+        "channelDelta": 2,
+        "addedCount": 3,
+        "removedCount": 1,
+        "addedChannels": [
+          "TRT DİYANET ÇOCUK",
+          "ETV MANiSA",
+          "BRT 1"
+        ],
+        "removedChannels": [
+          "TR24 TV (720p)"
+        ]
+      }
     }
   ]
 }
