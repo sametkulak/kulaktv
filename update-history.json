@@ -5124,6 +5124,49 @@
           "TR24 TV (720p)"
         ]
       }
+    },
+    {
+      "updatedAt": "2026-12-26T09:01:07.098287+00:00",
+      "status": "updated",
+      "sourceCount": 6,
+      "configuredSourceCount": 7,
+      "channelCount": 275,
+      "logosFilled": 1,
+      "health": {
+        "checked": 415,
+        "healthy": 302,
+        "failed": 113,
+        "ratio": 0.728
+      },
+      "providers": {
+        "ByteFix Repairs": 80,
+        "iptv-org Türkiye": 87,
+        "discevisita": 95,
+        "iptv-turk-tr": 68,
+        "qazim/IPTV": 87,
+        "dearbulut Türkiye": 89
+      },
+      "epg": {
+        "status": "updated",
+        "matchedChannels": 86,
+        "programmeCount": 2602
+      },
+      "changes": {
+        "channelDelta": -5,
+        "addedCount": 1,
+        "removedCount": 6,
+        "addedChannels": [
+          "DHA Canli"
+        ],
+        "removedChannels": [
+          "Sozcu TV (1080p)",
+          "Tivibu Spor (1080p)",
+          "KRT",
+          "GUNEYDOGU TV",
+          "A News (1080p)",
+          "DMAX (Turkiye) (1080p)"
+        ]
+      }
     }
   ]
 }

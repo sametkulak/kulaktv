@@ -1,24 +1,11 @@
 {
   "status": "updated",
-  "updatedAt": "2026-12-25T09:00:56.043379+00:00",
-  "channelCount": 280,
-  "sourceCount": 7,
+  "updatedAt": "2026-12-26T09:01:07.098287+00:00",
+  "channelCount": 275,
+  "sourceCount": 6,
   "changed": true,
   "configuredSourceCount": 7,
   "sources": [
-    {
-      "name": "OnurEröz Türkiye",
-      "url": "https://onureroz.com/indirmeler/turk/index.m3u",
-      "resolvedUrl": "https://onureroz.com/indirmeler/turk/index.m3u",
-      "channelCount": 390,
-      "rawChannelCount": 390,
-      "filteredOutCount": 0,
-      "filter": "none",
-      "status": "ok",
-      "trustScore": 60,
-      "trustLabel": "Orta",
-      "automatic": false
-    },
     {
       "name": "ByteFix Repairs",
       "url": "https://tinyurl.com/ByteFixRepairs2026",
@@ -36,8 +23,8 @@
       "name": "iptv-org Türkiye",
       "url": "https://iptv-org.github.io/iptv/countries/tr.m3u",
       "resolvedUrl": "https://iptv-org.github.io/iptv/countries/tr.m3u",
-      "channelCount": 157,
-      "rawChannelCount": 157,
+      "channelCount": 156,
+      "rawChannelCount": 156,
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
@@ -80,7 +67,7 @@
       "filteredOutCount": 0,
       "filter": "none",
       "status": "ok",
-      "trustScore": 88,
+      "trustScore": 87,
       "trustLabel": "Çok güvenilir",
       "automatic": false
     },
@@ -89,198 +76,206 @@
       "url": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "resolvedUrl": "https://dearbulut.github.io/iptv/playlists/language/tur.m3u",
       "channelCount": 157,
-      "rawChannelCount": 164,
-      "filteredOutCount": 7,
+      "rawChannelCount": 163,
+      "filteredOutCount": 6,
       "filter": "Turkish TV only: radio/podcast/webcam/adult excluded",
       "status": "ok",
       "trustScore": 89,
       "trustLabel": "Çok güvenilir",
       "automatic": false
+    },
+    {
+      "name": "OnurEröz Türkiye",
+      "url": "https://onureroz.com/indirmeler/turk/index.m3u",
+      "error": "HTTP Error 415: Unsupported Media Type"
     }
   ],
-  "logosFilled": 17,
+  "logosFilled": 1,
   "healthCheck": {
     "enabled": true,
     "verification": "M3U8 manifest + at least one media segment",
-    "checkedUrls": 553,
-    "healthyUrls": 343,
-    "failedUrls": 210,
+    "checkedUrls": 415,
+    "healthyUrls": 302,
+    "failedUrls": 113,
     "failures": [
       {
-        "channel": "NOW TV",
-        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
-        "detail": "('İki testte de başarısız • The read operation timed out',)"
+        "channel": "TRT 1",
+        "url": "https://trt.daioncdn.net/trt-1/master.m3u8?app=web",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
       },
       {
-        "channel": "NOW TV",
-        "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
-        "detail": "('İki testte de başarısız • The read operation timed out',)"
+        "channel": "TRT 1",
+        "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+        "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TV 8",
-        "url": "https://x.canlitvapp.com/kanal8/index.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno 111] Connection refused>',)"
+        "channel": "TRT 1",
+        "url": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8",
+        "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TV 8",
-        "url": "https://trn03.tulix.tv/gt-tv8-tv/tracks-v1a1/mono.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+        "channel": "TRT 1",
+        "url": "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
+        "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TV 8",
-        "url": "https://bcovlive-a.akamaihd.net/ccee7091e86040d18e14cd0efef2a51b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 400: Bad Request',)"
-      },
-      {
-        "channel": "TV 8",
-        "url": "https://goldvod.org/tv/uyanik?id=8&extension=m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "TV 8",
+        "channel": "TV8",
         "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788",
         "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
       },
       {
-        "channel": "TV 8",
+        "channel": "TV8",
         "url": "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
         "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
       },
       {
-        "channel": "SHOW TV HD",
-        "url": "https://goldvod.org/live/hpgdiscoo/123456/521.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
+        "channel": "TV8 5",
+        "url": "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=tv8bucuk_web",
+        "detail": "('İki testte de başarısız • HTTP Error 401: Unauthorized',)"
       },
       {
-        "channel": "SHOW TV HD",
-        "url": "https://tv.cdn-vizi.workers.dev/?ID=3",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
-      },
-      {
-        "channel": "STAR TV",
-        "url": "https://dogus-live.daioncdn.net/startv/startv_720p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
-      },
-      {
-        "channel": "STAR TV",
-        "url": "https://emmazbvkkf.turknet.ercdn.net/cnifuowzza/startv/startv_720p.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
-      },
-      {
-        "channel": "STAR TV",
-        "url": "https://tv.cdn-vizi.workers.dev/?ID=5",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -3] Temporary failure in name resolution>',)"
-      },
-      {
-        "channel": "STAR TV",
-        "url": "https://raw.githubusercontent.com/ipstreet312/freeiptv/refs/heads/master/ressources/tur/star.m3u8",
-        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
-      },
-      {
-        "channel": "KANAL 7",
-        "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8",
-        "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 401: Unauthorized',)"
-      },
-      {
-        "channel": "KANAL 7",
+        "channel": "Kanal 7",
         "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
         "detail": "('İki testte de başarısız • segment unavailable: HTTP Error 401: Unauthorized',)"
       },
       {
-        "channel": "KANAL 7",
-        "url": "https://kanal7dvr.blutv.com/blutv_kanal7_dvr2/live_720p2000000kbps/index.m3u8",
-        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'kanal7dvr.blutv.com'. (_ssl.c:1081)>\",)"
-      },
-      {
-        "channel": "360",
-        "url": "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
+        "channel": "TGRT Haber",
+        "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "TV100",
-        "url": "https://tv100-live.daioncdn.net/tv100/tv100_1080p.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "TV100",
-        "url": "https://tv100.daioncdn.net/tv100/tv100_1080p.m3u8?app=web",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
-      },
-      {
-        "channel": "HABERTURK",
-        "url": "https://trn03.tulix.tv/gt-haberturk/index.m3u8",
+        "channel": "24 TV",
+        "url": "https://tv.ensonhaber.com/tv24/tv24.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "24",
-        "url": "https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8",
+        "channel": "360 TV",
+        "url": "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aSPOR/aSPOR_1080p.m3u8",
+        "channel": "TVNET",
+        "url": "https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://x.canlitvapp.com/aSPOR/index.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno 111] Connection refused>',)"
+        "channel": "TVNET",
+        "url": "https://mn-nl.mncdn.com/tvnet/tvnet/playlist.m3u8",
+        "detail": "('İki testte de başarısız • [Errno 104] Connection reset by peer',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aSPOR/aSPOR_1080p.m3u8",
+        "channel": "CNBC-E",
+        "url": "https://raw.githubusercontent.com/tecotv2025/tecotv/refs/heads/main/playlist/CNBC_E.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://217.30.11.74/e/158.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error timed out>',)"
+        "channel": "Guneydogu TV",
+        "url": "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aSPOR/aSPOR.m3u8",
+        "channel": "Guneydogu TV",
+        "url": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://live.canlitvulusal.xyz/live/aspor/index.m3u8",
-        "detail": "('İki testte de başarısız • <urlopen error [Errno -2] Name or service not known>',)"
+        "channel": "TürkHaber",
+        "url": "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor_1080p.m3u8",
+        "channel": "TRT Belgesel",
+        "url": "https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+      },
+      {
+        "channel": "GZT",
+        "url": "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
       },
       {
-        "channel": "A SPOR",
-        "url": "https://trkvz-live.daioncdn.net/aspor/aspor.m3u8",
+        "channel": "GZT",
+        "url": "https://mn-nl.mncdn.com/gzttv/gzttv/playlist.m3u8",
+        "detail": "('İki testte de başarısız • [Errno 104] Connection reset by peer',)"
+      },
+      {
+        "channel": "TRT 2",
+        "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+      },
+      {
+        "channel": "TRT 2",
+        "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 403: Forbidden',)"
+      },
+      {
+        "channel": "Kanal Urfa",
+        "url": "https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
+      },
+      {
+        "channel": "Metropol TV",
+        "url": "https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
+      },
+      {
+        "channel": "Fortuna TV",
+        "url": "https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
+      },
+      {
+        "channel": "ETV Manisa",
+        "url": "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
+      },
+      {
+        "channel": "Erzurum Web TV",
+        "url": "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8",
         "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "Icel TV",
+        "url": "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
+      },
+      {
+        "channel": "Kanal 3",
+        "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
+        "detail": "('İki testte de başarısız • HTTP Error 404: Not Found',)"
+      },
+      {
+        "channel": "Kanal 32",
+        "url": "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
+        "detail": "(\"İki testte de başarısız • <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'edge1.socialsmart.tv'. (_ssl.c:1081)>\",)"
       }
     ],
     "ordering": "healthy-first, failed-last",
     "globalHealthDegraded": false,
-    "pendingRemoval": 8,
-    "removedAfterTwoFailures": 109
+    "pendingRemoval": 6,
+    "removedAfterTwoFailures": 65
   },
   "epg": {
     "version": 1,
     "status": "updated",
-    "updatedAt": "2026-12-25T09:00:56.043379+00:00",
-    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/24.json,https://www.turksatkablo.com.tr/userUpload/EPG/25.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
-    "matchedChannels": 83,
-    "programmeCount": 2601
+    "updatedAt": "2026-12-26T09:01:07.098287+00:00",
+    "sourceUrl": "https://www.turksatkablo.com.tr/userUpload/EPG/25.json,https://www.turksatkablo.com.tr/userUpload/EPG/26.json,https://dearbulut.github.io/iptv/epg/guide.xml.gz,https://raw.githubusercontent.com/trology85/iptv-epg-turkey/main/epg/turksat_epg.xml.gz",
+    "matchedChannels": 86,
+    "programmeCount": 2602
   },
   "changes": {
-    "channelDelta": 2,
-    "addedCount": 3,
-    "removedCount": 1,
+    "channelDelta": -5,
+    "addedCount": 1,
+    "removedCount": 6,
     "addedChannels": [
-      "TRT DİYANET ÇOCUK",
-      "ETV MANiSA",
-      "BRT 1"
+      "DHA Canli"
     ],
     "removedChannels": [
-      "TR24 TV (720p)"
+      "Sozcu TV (1080p)",
+      "Tivibu Spor (1080p)",
+      "KRT",
+      "GUNEYDOGU TV",
+      "A News (1080p)",
+      "DMAX (Turkiye) (1080p)"
     ]
   },
   "message": "Multi-source playlist merged successfully."
